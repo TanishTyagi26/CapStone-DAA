@@ -1,6 +1,6 @@
 # Mini-Courier Planner: Algorithmic Design, Empirical Evaluation, and Optimization Report
 
-**Author:** Shreyash (DAA Capstone Project)  
+**Author:** Tanish (DAA Capstone Project)  
 **Date:** November 2026  
 **Subject:** Design and Analysis of Algorithms (DAA)  
 
